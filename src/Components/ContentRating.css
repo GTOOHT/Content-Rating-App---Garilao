@@ -1,44 +1,73 @@
-/* ImageRatingComponent.css */
-
 .content-rating {
-    text-align: center;
-    margin-bottom: 20px;
+    width: 780px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+.content-rating p {
+    font-size: 18px;
+    line-height: 1.55;
+    text-align: justify;
+    margin: 0;
+    color: #222;
+}
+
+.reaction-stats {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
-  }
-  
-  .image {
-    max-width: 100%;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
-  }
-  
-  .rating-buttons {
-    margin-top: 10px;
-  }
-  
-  .like-button,
-  .dislike-button {
-    padding: 10px 20px;
-    margin: 0 10px;
+    gap: 45px;
+    margin-top: 30px;
+    padding: 15px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 7px;
     font-size: 16px;
-    cursor: pointer;
+    color: #555;
+}
+
+.reaction-icon {
+    font-size: 22px;
+}
+
+.stat-number {
+    font-weight: bold;
+    color: #333;
+}
+
+.total-stat {
+    font-size: 16px;
+    color: #777;
+}
+
+.rating-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.rating-buttons button {
+    width: 170px;
+    height: 55px;
+    background-color: #2196d2;
+    color: white;
     border: none;
-    border-radius: 5px;
-    background-color: #3498db;
-    color: #fff;
-    transition: background-color 0.3s;
-  }
-  
-  .like-button:hover,
-  .dislike-button:hover {
-    background-color: #2980b9;
-  }
-  
-  #reactInfo{
-    max-width: 400px;
-    text-align: justify;
-  }
+    border-radius: 4px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.rating-buttons button:hover {
+    background-color: #1687c1;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+}
